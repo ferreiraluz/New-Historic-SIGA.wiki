@@ -8,7 +8,7 @@
 * Importe o arquivo sc_conexao ou o path dito acima.
 * Chame a função newHistoric e passe os paramêtros: $titulo_historico, $acao, $cliente, $recrutador, $recrutador_anterior
 
-Chave                                  | Valor                                                                 |
+Parâmetro                                | Explicação                                                                |
 | -------------------------------------- | --------------------------------------------------------------------- |
 | **titulo_historico**                   | Aqui normalmente vem o nome do cliente + ação executada. Mas fica a critério de cada caso |
 | **acao**                               | Ação executada no momento. Exemplo: distrato, transferência                               |
